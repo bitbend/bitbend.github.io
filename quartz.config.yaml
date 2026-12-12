@@ -235,7 +235,7 @@ plugins:
     options:
       links:
         GitHub: https://github.com/bitbend
-        Discord Community: https://discord.gg/pCNJ3bgFYj
+        Discord: https://discord.gg/pCNJ3bgFYj
   - source: "@quartz-community/recent-notes"
     enabled: true
     options:
